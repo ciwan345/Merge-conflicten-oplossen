@@ -39,4 +39,9 @@ Wat ik nog wil leren:
 
 1. Hoe ik merge-conflicten oplos.
 2. Hoe ik `git rebase` gebruik.
+<<<<<<< HEAD
 3. Hoe ik met pull requests werk............
+=======
+3. Hoe ik met pull requests werk..............
+>>>>>>> 3296c2386a45a16aff4efc6cd4a03ea19e6957b7
+
